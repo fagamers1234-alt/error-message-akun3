@@ -10,7 +10,7 @@ Entry for the make.fun competition
 `main.ts` writes One single-sentence error message (at most 25 words) for an everyday human problem, with a realistic error code.
 
 The gate: the entry must be UTF-8 text of 1 to 180 characters, not only white space, on a single line. The program validates the line before
-writing and throws instead of producing an invalid entry.
+writing and throws instead of producing an invalid entry. One sentence only: the code, the problem and the punchline in a single breath.
 
 Run locally:
 
