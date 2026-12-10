@@ -1,8 +1,10 @@
 // Funniest Error Message for Real Life Wins — entry for
 // make.fun competition u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b
 //
-// Writes ONE single-line entry (135 characters, max 180)
+// Writes ONE single-line entry (135 characters, max 180; 23 words, max 25)
 // to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+// Revised once for tightness: one sentence only, so the error code,
+// the problem and the punchline all pull together.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
